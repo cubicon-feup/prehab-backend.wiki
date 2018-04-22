@@ -19,8 +19,7 @@
 
 * [Mobile App](https://github.com/cubicon-feup/prehab-mobile) - [Getting Started](https://github.com/cubicon-feup/prehab-mobile/wiki/Gettig-Started)
 
-## API Documentation
-
+## [API Documentation](https://app.swaggerhub.com/apis/tiagoCMatias/Prehab/1.0.0)
 
 ## Documents
 * [Acceptance Test Plan](https://drive.google.com/open?id=1uCTM32l8v2VcgVKRQlAO0KZtTMWqGPNx)
