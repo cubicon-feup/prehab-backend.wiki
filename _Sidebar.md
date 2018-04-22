@@ -1,6 +1,6 @@
 ## Server
-* [Backend](prehab.cubicon.xyz:8000)
-* [Web App](prehab.cubicon.xyz)
+* [Backend](http://prehab.cubicon.xyz:8000)
+* [Web App](http://prehab.cubicon.xyz)
 
 [Getting Started With the Backend](https://github.com/cubicon-feup/prehab-backend/wiki/Gettig-Started)
 [Getting Started with the Web App](https://github.com/cubicon-feup/prehab-webapp/wiki/Gettig-Started)
