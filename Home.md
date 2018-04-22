@@ -1,6 +1,6 @@
 ## Status of the Development
 
-* [Backend](https://github.com/cubicon-feup/prehab-backend)
+* [Backend](https://github.com/cubicon-feup/prehab-backend) - [Getting Started](https://github.com/cubicon-feup/prehab-backend/wiki/Gettig-Started)
 
 |||
 |---|---|
@@ -9,7 +9,7 @@
 | Automatic Code Quality | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/be081261e0084083ad03f6d1ef13e6fd)](https://www.codacy.com/app/Cubicon/prehab-backend?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=cubicon-feup/prehab-backend&amp;utm_campaign=Badge_Grade) |
 
 
-* [Web App](https://github.com/cubicon-feup/prehab-webapp)
+* [Web App](https://github.com/cubicon-feup/prehab-webapp) - [Getting Started](https://github.com/cubicon-feup/prehab-webapp/wiki/Gettig-Started)
 
 |||
 |---|---|
@@ -17,9 +17,10 @@
 | Automatic Code Quality | [![Codacy Badge](https://api.codacy.com/project/badge/Grade/6e9cef87033d4043a96cfe7c8b5c1eef)](https://www.codacy.com/app/Cubicon/prehab-webapp?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=cubicon-feup/prehab-webapp&amp;utm_campaign=Badge_Grade) |
 
 
-* [Mobile App](https://github.com/cubicon-feup/prehab-mobile)
+* [Mobile App](https://github.com/cubicon-feup/prehab-mobile) - [Getting Started](https://github.com/cubicon-feup/prehab-mobile/wiki/Gettig-Started)
 
-## [Getting Started](https://github.com/cubicon-feup/prehab-backend/wiki/Gettig-Started)
+## API Documentation
+
 
 ## Documents
 * [Acceptance Test Plan](https://drive.google.com/open?id=1uCTM32l8v2VcgVKRQlAO0KZtTMWqGPNx)
