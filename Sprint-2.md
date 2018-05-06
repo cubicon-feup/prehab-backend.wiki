@@ -17,13 +17,13 @@ We were also able to tweak some issues in the mobile app and finishing all backe
 ## Sprint Retrospective
 
 ### Start
--
+
 
 ### Stop
 The team needs to stop delaying some tasks.
 
 ### Continue
--
+
 
 
 
